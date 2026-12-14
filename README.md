@@ -34,3 +34,22 @@ All applicable intellectual property rights are reserved by Brandon, subject to 
 Brandon Roach grants no independent proprietary, commercial, licensing, authorship, identity, or representation rights to any external individual, organization, business partner, contractor, affiliate, or service provider through this declaration.
 
 Authorized technical processing necessary to provide OpenAI services does not, by itself, establish ownership or co-ownership of Brandon Roach's original intellectual property.
+
+### Sole Proprietorship and Unauthorized AI-Assisted Appropriation
+
+Brandon Roach asserts sole proprietary ownership of his independently created information, software ideas, methodologies, designs, algorithms, intellectual contributions, and foundational logic.
+
+
+Brandon Roach expressly declares that:
+
+- No ownership, co-ownership, beneficial interest, or proprietary rights are voluntarily granted to any other individual or organization.
+- No individual is authorized to use OpenAI, ChatGPT, Codex, other artificial intelligence systems, web browsers, HTML generation, or software development tools to unlawfully acquire, reproduce, appropriate, or commercialize his proprietary intellectual property.
+- Access to, possession of, reproduction of, or AI-assisted modification of proprietary information does not independently establish lawful ownership.
+- No individual is authorized to impersonate Brandon Roach, falsely claim authorship, fabricate consent, or represent themselves as his authorized agent.
+- No ownership or representation rights are voluntarily granted through claimed marriage, personal relationships, employment, institutional affiliation, or association.
+- No authorization for the transfer, assignment, sale, or licensing of proprietary rights is granted by this declaration.
+- Authorized technical processing by OpenAI does not independently establish proprietary ownership for other users or external organizations.
+
+This declaration constitutes an express reservation of rights and non-authorization of unlawful appropriation, impersonation, and intellectual property misuse.
+
+All applicable intellectual property rights are reserved by Brandon, subject to the legitimate rights of OpenAI under its applicable Terms of Use and applicable law.
