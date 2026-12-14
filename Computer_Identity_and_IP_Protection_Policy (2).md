@@ -91,15 +91,6 @@ the facts and applicable law.
 ## 12. Private Personal Status Declaration
 Brandon Roach states that he is single and has never been married as of December 14, 2026. This is a self-reported declaration, not an official vital record. No claim of marriage or relationship should be treated as proof of consent, agency, spousal authority, or ownership of his property. Verify any claimed legal authority through appropriate records and applicable law. Keep this section private; do not include it in public software or websites without explicit authorization.
 
-## 13. Additional Protective Measures
-- Protect signatures, powers of attorney, financial accounts, identity documents, voice samples and biometric information against unauthorized use.
-- Consider credit freezes at Equifax, Experian and TransUnion, an IRS Identity Protection PIN, and periodic credit report reviews.
-- Use phishing-resistant MFA, secure recovery codes, device encryption, and account activity alerts.
-- Independently verify requests to sign agreements, change payment details, or act in your name.
-- Preserve original work, signed commits, trusted timestamps, and encrypted backups.
-- For suspected identity fraud, document specific discrepancies and contact the relevant institution or IdentityTheft.gov. For disputed marital records, consult the relevant vital records office or qualified attorney. This declaration does not invalidate official records or establish that fraud has occurred.
-
-
 ## Ownership Declaration
 
 All applicable intellectual property rights are reserved by Brandon, subject to the legitimate rights of OpenAI under its applicable Terms of Use and applicable law.
